@@ -5,8 +5,8 @@ setup(
     version="2.5",
     py_modules=["Lyrox"],
     author="Lyrox",
-    description="Telegram: @LyroxPy",
-    url="https://t.me/LyroxPy",
+    description="Telegram: @LyroxCode",
+    url="https://t.me/LyroxCode",
     classifiers=[
         "Programming Language :: Python :: 3",
         "License :: OSI Approved :: MIT License",
